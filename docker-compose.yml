@@ -1,0 +1,24 @@
+# PostgreSQL 16 + PostGIS for CivicFlow AI.
+# Start:  docker compose up -d        Stop:  docker compose down
+# Data is kept in the "civicflow_pgdata" volume between restarts.
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    container_name: civicflow-db
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: civicflow_dev_password
+      POSTGRES_DB: civicflow_db
+    ports:
+      - "5433:5432"   # 5433 on your machine, so it never clashes with a locally installed PostgreSQL
+    volumes:
+      - civicflow_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d civicflow_db"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+    restart: unless-stopped
+
+volumes:
+  civicflow_pgdata:
