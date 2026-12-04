@@ -3,7 +3,7 @@
 
 # CivicFlow AI
 
-### AI-Powered Campus Complaint Intelligence & Autonomous Workforce Allocation
+### Agentic-AI Powered Campus Complaint Intelligence
 
 **From student complaints to intelligent campus resolution.**
 
@@ -25,11 +25,9 @@
 
 ## Overview
 
-CivicFlow AI is an intelligent campus complaint management and workforce allocation system that integrates Machine Learning, Natural Language Processing, Agentic AI, geospatial intelligence and mathematical optimization.
-
 Unlike traditional complaint management platforms that rely on manual classification and task assignment, CivicFlow AI understands natural-language complaints, detects duplicate incidents, dynamically determines priorities and automatically assigns maintenance tasks to eligible workers.
 
-The objective is to reduce administrative effort, prevent duplicate maintenance tasks and improve campus resource utilization.
+The objective is to reduce administrative effort, prevent duplicate maintenance tasks and improve campus resource utilization as fast as it can.
 
 ## Project Demo
 
@@ -387,20 +385,6 @@ cd backend
 
 Verified numerical model-performance benchmarks are not currently published.
 
-## Future Improvements
-
-- Fairness-aware workforce allocation using completed task counts.
-- Multilingual complaint classification.
-- Computer vision-based complaint image analysis.
-- Embedding caching for faster duplicate detection.
-- Predictive maintenance and incident forecasting.
-- Deployment and security hardening.
-
-## Security
-
-Before public deployment, replace demo credentials and JWT secrets. Do not commit private environment files or sensitive complaint evidence.
-
-Large trained model files should be distributed using Git LFS or separate model hosting.
 
 ## License
 
