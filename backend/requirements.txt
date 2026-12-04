@@ -1,0 +1,34 @@
+# Tested with Python 3.11 - 3.13.
+# Install PyTorch first (CPU build, ~200 MB) - the setup script does this:
+#   pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+# then:
+#   pip install -r requirements.txt
+
+# --- API / database ---
+fastapi==0.165.0
+uvicorn[standard]==0.54.0
+SQLAlchemy==2.1.9
+psycopg[binary]==3.3.9
+GeoAlchemy2==0.21.0
+pydantic==2.14.4
+pydantic-settings==2.16.3
+python-dotenv==1.2.4
+alembic==1.20.1
+python-multipart==0.0.34
+pwdlib[argon2]==0.4.2
+PyJWT==2.15.1
+
+# --- AI / ML ---
+torch==2.15.0
+transformers==5.24.1
+sentence-transformers==6.3.0
+numpy==2.3.5
+ortools==9.15.6755
+
+# --- Agent ---
+langgraph==1.2.24
+langchain-core==1.8.5
+
+# --- Tests ---
+httpx==0.29.0
+pytest==9.2.0
