@@ -52,21 +52,21 @@ The objective is to reduce administrative effort, prevent duplicate maintenance 
   <tr>
     <td align="center" width="50%">
       <b>Admin Dashboard</b><br><br>
-      <img src="./demo/Screenshot%202026-12-04%20172045.png" alt="Admin Dashboard" width="100%">
+      <img src="./Demo/Screenshot%202026-12-04%20172045.png" alt="Admin Dashboard" width="100%">
     </td>
     <td align="center" width="50%">
       <b>Student Complaint Dashboard</b><br><br>
-      <img src="./demo/Screenshot%202026-12-04%20172131.png" alt="Student Dashboard" width="100%">
+      <img src="./Demo/Screenshot%202026-12-04%20172131.png" alt="Student Dashboard" width="100%">
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
       <b>AI Student Complaint Analysis</b><br><br>
-      <img src="./demo/Screenshot%202026-12-04%20172144.png" alt="AI Complaint Analysis" width="100%">
+      <img src="./Demo/Screenshot%202026-12-04%20172144.png" alt="AI Complaint Analysis" width="100%">
     </td>
     <td align="center" width="50%">
       <b>Staff Dashboard</b><br><br>
-      <img src="./demo/Screenshot%202026-12-04%20172154.png" alt="Staff Dashboard" width="100%">
+      <img src="./Demo/Screenshot%202026-12-04%20172154.png" alt="Staff Dashboard" width="100%">
     </td>
   </tr>
 </table>
@@ -88,33 +88,54 @@ The objective is to reduce administrative effort, prevent duplicate maintenance 
 | Automated Monitoring | Retries unassigned tasks and escalates overdue incidents. |
 | Resolution Verification | Staff upload completion evidence for administrator verification. |
 
-## Architecture
 
-```mermaid
-flowchart TD
-    A[Student Complaint] --> B[DistilBERT Classification]
-    B --> C[Semantic Duplicate Detection]
 
-    C --> D{Matching Decision}
 
-    D -->|Duplicate| E[Update Existing Incident]
-    D -->|New Complaint| F[Create Incident]
-    D -->|Uncertain| G[Admin Review]
 
-    E --> H[Priority Calculation]
-    F --> H
-    G -->|Reviewed| H
 
-    H --> I[Task Generation]
-    I --> J[OR-Tools Workforce Optimization]
-    J --> K[Worker Assignment]
-    K --> L[Notifications]
-    L --> M[Task Completion]
-    M --> N[Admin Verification]
-    N --> O[Incident Resolved]
+
+## System Architecture
+
+```text
+             Student Complaint
+                     │
+                     ▼
+          DistilBERT Classification
+                     │
+                     ▼
+         Semantic Duplicate Detection
+            ┌────────┼────────┐
+            ▼        ▼        ▼
+         Existing   New    Admin Review
+         Incident Incident     │
+            │        │         │
+            └────────┼─────────┘
+                     ▼
+            Priority Calculation
+                     │
+                     ▼
+              Task Generation
+                     │
+                     ▼
+        OR-Tools Workforce Optimization
+                     │
+                     ▼
+             Worker Assignment
+                     │
+                     ▼
+             Task Completion
+                     │
+                     ▼
+            Admin Verification
+                     │
+                     ▼
+             Incident Resolved
 ```
 
-The complete workflow is orchestrated through LangGraph and integrated with FastAPI and PostgreSQL/PostGIS.
+The entire pipeline is orchestrated using **LangGraph**,
+powered by **FastAPI** and **PostgreSQL/PostGIS**.
+
+
 
 ## AI Engineering
 
