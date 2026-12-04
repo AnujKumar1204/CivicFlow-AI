@@ -1,0 +1,19 @@
+query_title,query_description,query_category,candidate_title,candidate_description,candidate_category,distance_m,hours_apart,candidate_status,expected_action
+Broken water pipe,Water pipe leaking outside library,plumbing,Water pipe leakage near library,Pipe is leaking outside the library building,plumbing,10,2,open,auto_link
+Internet not working,Campus internet unavailable in computer lab,network,Network outage in computer laboratory,Internet connection is down in the campus computer lab,network,15,3,open,auto_link
+Garbage overflow,Garbage bin overflowing near park,housekeeping,Overflowing dustbin near campus park,Dustbin is full and garbage is scattered around the park,cleaning,8,1,open,review
+Electrical short circuit,Short circuit in classroom switchboard,electrical,Short circuit in classroom,Electrical short circuit reported in the classroom,electrical,12,4,open,auto_link
+Drain blockage,Drain is blocked near hostel entrance,drainage,Blocked drainage near hostel,Water cannot flow through the hostel entrance drain,plumbing,20,5,open,auto_link
+Broken classroom chair,Chair is damaged in room 101,carpentry,Damaged chair in classroom 101,One classroom chair is broken and needs repair,carpentry,5,2,open,auto_link
+Water leakage,Water leaking from pipe near library,plumbing,Pipe leakage outside library,Water is coming out of a damaged pipe,plumbing,10,2,open,auto_link
+Network problem,WiFi connection unstable in academic block,network,Internet connectivity issue in academic block,WiFi keeps disconnecting in the academic building,network,15,3,open,auto_link
+Dirty corridor,Corridor needs cleaning near hostel,housekeeping,Unclean passage in hostel,The hostel passage is dirty and requires cleaning,cleaning,10,2,open,auto_link
+Light not working,Ceiling light is not functioning in classroom,electrical,Flickering classroom light,The classroom light keeps flickering and may need replacement,electrical,12,3,open,review
+Drainage smell,Bad smell coming from campus drain,drainage,Blocked drain near campus,Drainage issue causing an unpleasant smell,plumbing,18,4,open,auto_link
+Damaged desk,Student desk is broken in classroom,carpentry,Loose classroom furniture,Classroom desk has damaged legs and needs repair,carpentry,8,2,open,auto_link
+Water leakage,Water leaking near library,plumbing,Water pipe leaking near library,Pipe leakage outside the library,plumbing,100,2,open,new_incident
+Water leakage,Water leaking near library,plumbing,Water pipe leaking near library,Pipe leakage outside the library,plumbing,10,30,open,new_incident
+Water leakage,Water leaking near library,plumbing,Water pipe leaking near library,Pipe leakage outside the library,plumbing,10,2,resolved,new_incident
+Water leakage,Water leaking near library,plumbing,Water pipe leaking near library,Pipe leakage outside the library,housekeeping,10,2,open,new_incident
+Fire alarm issue,Fire alarm malfunction in laboratory,electrical,Water leakage near library,Pipe leakage outside the library,plumbing,10,2,open,new_incident
+Broken projector,Projector is not working in seminar hall,it support,Projector is not working in seminar hall,Display equipment has stopped working in seminar hall,it support,10,2,closed,new_incident

@@ -1,0 +1,31 @@
+title,description,category,expected_priority
+Fire near laboratory,Flames are spreading inside the laboratory,electrical,critical
+Gas leakage,Strong gas leak detected near the chemistry laboratory,plumbing,critical
+Exposed live wire,An exposed live wire is accessible to students,electrical,critical
+Building collapse,Part of the building structure has collapsed,carpentry,critical
+Severe injury,An accident has caused a severe injury,housekeeping,critical
+Electrical sparking,Sparking is coming from an electrical panel,electrical,high
+Smoke in server room,Smoke detected near the server equipment,it support,high
+Burst pipe,A burst pipe is flooding the corridor,plumbing,high
+Sewage overflow,Sewage is overflowing near the hostel,drainage,high
+Network outage,The campus network is completely unavailable,network,high
+Water leakage near library,Water is leaking from a pipe near the library,plumbing,medium
+Blocked drainage,Drainage is blocked near the main building,drainage,medium
+Broken equipment,Classroom equipment is not working properly,electrical,medium
+Bad smell,An unpleasant smell is coming from the washroom,cleaning,medium
+Damaged furniture,Several classroom desks are damaged,carpentry,medium
+Routine cleaning,The corridor requires routine cleaning,housekeeping,low
+Cosmetic damage,Minor cosmetic damage on the classroom wall,carpentry,low
+Small repair,A small repair is required for a classroom door,carpentry,low
+Suggestion for improvement,Please improve the appearance of the garden,housekeeping,low
+Minor damage,There is minor damage to a notice board,housekeeping,low
+No explicit urgency,The classroom requires general maintenance,carpentry,low
+Unknown category,General maintenance is requested,other,medium
+No fire detected,Inspection confirms that there is no fire or smoke,housekeeping,low
+Routine inspection,No urgent issue was found during the routine inspection,housekeeping,low
+No electrical shock,There is no electrical shock reported,electrical,medium
+Fire risk ruled out,The inspection confirmed that fire risk is ruled out,housekeeping,low
+No urgent repair,No urgent repair is required for the classroom,carpentry,low
+Without smoke,The room was inspected without any smoke detected,housekeeping,low
+Water leakage with minor damage,Water leakage is present along with minor wall damage,plumbing,medium
+Urgent electrical repair,An electrical short circuit requires immediate attention,electrical,high
