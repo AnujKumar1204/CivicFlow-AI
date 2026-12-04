@@ -40,10 +40,6 @@ The objective is to reduce administrative effort, prevent duplicate maintenance 
 </div>
 
 <!-- Replace YOUR_DEMO_VIDEO_LINK with your actual video URL. -->
-
-## Project Screenshots
-
-
 ## Project Screenshots
 
 <table>
