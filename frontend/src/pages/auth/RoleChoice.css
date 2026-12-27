@@ -1,0 +1,31 @@
+.cf-role-choice {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr 0.8fr;
+  padding: 4px;
+  gap: 2px;
+  background: #eef1f8;
+  border-radius: 12px;
+}
+.cf-role-choice button {
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: #424e68;
+  font: inherit;
+  font-size: clamp(12px, 3.3vw, 14px);
+  font-weight: 600;
+  padding: 0 3px;
+  min-height: 44px;
+  cursor: pointer;
+}
+.cf-role-choice button:hover { background: #fff; }
+.cf-role-choice button[aria-pressed="true"] {
+  color: white;
+  background: var(--primary, #3757d6);
+  box-shadow: 0 2px 5px #202f6226;
+}
+.cf-role-choice button:focus-visible { outline: 2px solid #243771; outline-offset: 2px; }
+.cf-role-choice button:disabled { cursor: wait; }
+@media (max-width: 340px) {
+  .cf-role-choice { grid-template-columns: 1fr; }
+}
